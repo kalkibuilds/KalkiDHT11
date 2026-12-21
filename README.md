@@ -74,3 +74,8 @@ The sensor transaction is synchronous; budget roughly 25 ms on a working sensor.
 ## Copyright and use
 
 Copyright © 2026 Kalki Builds. You may download, install and use this library in Arduino IDE, including compiling it into your sketches. See the [use permission](LICENSE.md). Linked vendor documents remain third-party materials.
+
+
+## Free classroom sample
+
+Try the [20-minute Arduino Uno lab (PDF)](KalkiDHT11_Free_Uno_Sample.pdf). It includes a wiring diagram, setup steps, and a worksheet for recording three readings. The library remains free to download and use under its existing terms.

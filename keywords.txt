@@ -1,0 +1,4 @@
+KalkiDHT11	KEYWORD1
+statusText	KEYWORD2
+temperatureC	KEYWORD2
+humidityRH	KEYWORD2
